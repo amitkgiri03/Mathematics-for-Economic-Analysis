@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Course file: Mathematics for Economic Analysis, PG programme, Semester January to April 2027, taught by Amit K. Giri.">
+<title>Mathematics for Economic Analysis | Course File 2027</title>
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --surface: #ffffff;
+    --text: #1f2328;
+    --muted: #5b6370;
+    --accent: #1d4e89;
+    --accent-soft: #e6eef8;
+    --border: #d9d6cc;
+    --row-alt: #faf9f5;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171a;
+      --surface: #1e2226;
+      --text: #e6e8eb;
+      --muted: #9aa3ae;
+      --accent: #7fb0e8;
+      --accent-soft: #22303f;
+      --border: #3a4047;
+      --row-alt: #1a1d21;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15171a;
+    --surface: #1e2226;
+    --text: #e6e8eb;
+    --muted: #9aa3ae;
+    --accent: #7fb0e8;
+    --accent-soft: #22303f;
+    --border: #3a4047;
+    --row-alt: #1a1d21;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+    font-size: 1rem;
+  }
+  header.site {
+    background: var(--accent);
+    color: #fff;
+    padding: 2.5rem 1.25rem 2rem;
+  }
+  header.site .wrap { max-width: 980px; margin: 0 auto; }
+  header.site h1 {
+    margin: 0 0 .35rem;
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+    font-weight: 700;
+    letter-spacing: .2px;
+  }
+  header.site p { margin: .2rem 0; opacity: .92; }
+  nav.toc {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
+  nav.toc ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: .6rem 1.25rem;
+    max-width: 980px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem 1.1rem;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: .9rem;
+  }
+  nav.toc a { color: var(--accent); text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
+  }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.4rem 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+    margin: 0 0 .9rem;
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent-soft);
+    padding-bottom: .4rem;
+  }
+  h3 { font-size: 1.05rem; margin: 1.1rem 0 .4rem; }
+  p { margin: .5rem 0; }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: .75rem;
+    margin: .8rem 0 1rem;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .meta-grid div {
+    background: var(--accent-soft);
+    border-radius: 8px;
+    padding: .65rem .8rem;
+    font-size: .92rem;
+  }
+  .meta-grid strong { display: block; color: var(--accent); font-size: .8rem; text-transform: uppercase; letter-spacing: .6px; }
+  ol.outcomes, ul.plain { padding-left: 1.2rem; }
+  ol.outcomes li, ul.plain li { margin: .4rem 0; }
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: .9rem;
+  }
+  th, td {
+    text-align: left;
+    padding: .55rem .6rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    position: sticky;
+    top: 0;
+  }
+  tbody tr:nth-child(even) { background: var(--row-alt); }
+  td.wk { white-space: nowrap; font-weight: 700; }
+  td.date { white-space: nowrap; color: var(--muted); }
+  .note { color: var(--muted); font-size: .9rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85rem; }
+  .contact-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    display: inline-block;
+    min-width: 280px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .contact-card a { color: var(--accent); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .85rem;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 1rem;
+  }
+  @media (max-width: 600px) {
+    section { padding: 1rem; }
+    th, td { padding: .45rem .4rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <h1>Mathematics for Economic Analysis</h1>
+    <p>Postgraduate Programme &middot; Course File &middot; Semester: January to April 2027</p>
+    <p>Instructor: Amit K. Giri</p>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Course file sections">
+  <ul>
+    <li><a href="#overview">Course Overview</a></li>
+    <li><a href="#outcomes">Course Outcomes</a></li>
+    <li><a href="#schedule">Weekly Schedule</a></li>
+    <li><a href="#resources">Learning Resources</a></li>
+    <li><a href="#teacher">Teacher's Information</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section id="overview">
+    <h2>1. Course Overview</h2>
+    <div class="meta-grid">
+      <div><strong>Paper</strong>Mathematics for Economic Analysis</div>
+      <div><strong>Level</strong>Postgraduate (PG)</div>
+      <div><strong>Period</strong>8 January 2027 to 30 April 2027</div>
+      <div><strong>Duration</strong>17 teaching weeks</div>
+      <div><strong>Instructor</strong>Amit K. Giri</div>
+    </div>
+    <p>
+      This paper develops the mathematical tools that underpin modern economic theory. It is designed for
+      postgraduate students who need to read, build and solve formal economic models with confidence. The
+      course moves from the foundations of sets and functions, through calculus and optimisation, to linear
+      algebra and dynamic equations, with economic applications threaded through every unit.
+    </p>
+    <p>
+      The course follows an outcome-based approach in keeping with NEP 2020. Each topic is taught with
+      worked economic examples so that students see how the mathematics is used in consumer theory, producer
+      theory, general equilibrium, growth and dynamics.
+    </p>
+
+    <h3>Units at a glance</h3>
+    <ul class="plain">
+      <li><strong>Unit I:</strong> Sets, functions, limits and continuity (Weeks 1 to 3)</li>
+      <li><strong>Unit II:</strong> Differential calculus and its applications (Weeks 4 to 7)</li>
+      <li><strong>Unit III:</strong> Optimisation: unconstrained, constrained and comparative statics (Weeks 8 to 11)</li>
+      <li><strong>Unit IV:</strong> Linear algebra and systems of equations (Weeks 12 to 14)</li>
+      <li><strong>Unit V:</strong> Integration, differential and difference equations (Weeks 15 to 16)</li>
+      <li><strong>Revision:</strong> Review and end-semester preparation (Week 17)</li>
+    </ul>
+
+    <h3>Prerequisites</h3>
+    <p>
+      A working knowledge of undergraduate algebra and single-variable calculus. Familiarity with basic
+      economic models (demand, supply, utility, production) is helpful but not required.
+    </p>
+  </section>
+
+  <section id="outcomes">
+    <h2>2. Course Outcomes</h2>
+    <p>On successful completion of this course, students will be able to:</p>
+    <ol class="outcomes">
+      <li><strong>CO1 (Understand):</strong> Explain the role of sets, functions, limits and continuity in formal economic models.</li>
+      <li><strong>CO2 (Apply):</strong> Compute derivatives and use them for marginal analysis, elasticities and approximations.</li>
+      <li><strong>CO3 (Analyse):</strong> Solve unconstrained, equality-constrained and inequality-constrained optimisation problems, including Lagrange and Kuhn-Tucker methods.</li>
+      <li><strong>CO4 (Apply):</strong> Perform comparative statics using the implicit function and envelope theorems.</li>
+      <li><strong>CO5 (Apply):</strong> Use vectors, matrices and determinants to solve linear systems, including Leontief input-output models.</li>
+      <li><strong>CO6 (Analyse):</strong> Use eigenvalues and quadratic forms to assess definiteness and stability.</li>
+      <li><strong>CO7 (Create):</strong> Formulate and solve differential and difference equations describing dynamic economic systems.</li>
+    </ol>
+  </section>
+
+  <section id="schedule">
+    <h2>3. Weekly Schedule</h2>
+    <p class="note">Dates are for the week commencing on the date shown. Institutional holidays and the examination calendar may shift individual sessions; the sequence of topics is what matters.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Week</th>
+            <th scope="col">Week commencing</th>
+            <th scope="col">Topic</th>
+            <th scope="col">Key content</th>
+            <th scope="col">Outcome</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="wk">1</td><td class="date">8 Jan 2027</td><td>Sets, relations and the real number system</td><td>Set operations, ordered field properties, supremum and infimum, intervals</td><td>CO1</td></tr>
+          <tr><td class="wk">2</td><td class="date">15 Jan 2027</td><td>Functions</td><td>Domain, range, types of functions, graphs, inverse and composite functions</td><td>CO1</td></tr>
+          <tr><td class="wk">3</td><td class="date">22 Jan 2027</td><td>Limits and continuity</td><td>Sequences and limits of functions, continuity, intermediate value theorem, extreme value theorem</td><td>CO1</td></tr>
+          <tr><td class="wk">4</td><td class="date">29 Jan 2027</td><td>Differentiation I</td><td>Derivative as a rate of change, differentiation rules, marginal cost and revenue, elasticity</td><td>CO2</td></tr>
+          <tr><td class="wk">5</td><td class="date">5 Feb 2027</td><td>Differentiation II</td><td>Higher-order derivatives, concavity and convexity, Taylor's theorem and approximation</td><td>CO2</td></tr>
+          <tr><td class="wk">6</td><td class="date">12 Feb 2027</td><td>Single-variable optimisation</td><td>Mean value theorem, critical points, first and second order conditions, monopoly examples</td><td>CO3</td></tr>
+          <tr><td class="wk">7</td><td class="date">19 Feb 2027</td><td>Multivariable calculus</td><td>Partial derivatives, total differential, chain rule, homogeneous and homothetic functions, Euler's theorem</td><td>CO2</td></tr>
+          <tr><td class="wk">8</td><td class="date">26 Feb 2027</td><td>Unconstrained optimisation in several variables</td><td>Hessian matrix, definiteness, saddle points, multi-product firm examples</td><td>CO3</td></tr>
+          <tr><td class="wk">9</td><td class="date">5 Mar 2027</td><td>Equality-constrained optimisation</td><td>Lagrange multipliers, bordered Hessian, utility maximisation and cost minimisation</td><td>CO3</td></tr>
+          <tr><td class="wk">10</td><td class="date">12 Mar 2027</td><td>Inequality-constrained optimisation</td><td>Kuhn-Tucker conditions, constraint qualifications, corner solutions</td><td>CO3</td></tr>
+          <tr><td class="wk">11</td><td class="date">19 Mar 2027</td><td>Comparative statics</td><td>Implicit function theorem, envelope theorem, sensitivity of optimal solutions to parameters</td><td>CO4</td></tr>
+          <tr><td class="wk">12</td><td class="date">26 Mar 2027</td><td>Vectors and matrices</td><td>Vector spaces, matrix operations, determinants, rank, inverse of a matrix</td><td>CO5</td></tr>
+          <tr><td class="wk">13</td><td class="date">2 Apr 2027</td><td>Systems of linear equations</td><td>Gaussian elimination, Cramer's rule, Leontief input-output model</td><td>CO5</td></tr>
+          <tr><td class="wk">14</td><td class="date">9 Apr 2027</td><td>Eigenvalues and quadratic forms</td><td>Characteristic equation, diagonalisation, quadratic forms, definiteness and stability</td><td>CO6</td></tr>
+          <tr><td class="wk">15</td><td class="date">16 Apr 2027</td><td>Integration and differential equations</td><td>Definite and indefinite integrals, first-order separable and linear differential equations, economic growth examples</td><td>CO7</td></tr>
+          <tr><td class="wk">16</td><td class="date">23 Apr 2027</td><td>Difference equations and dynamics</td><td>First-order and second-order linear difference equations, stability, introduction to dynamic optimisation</td><td>CO7</td></tr>
+          <tr><td class="wk">17</td><td class="date">30 Apr 2027</td><td>Revision and review</td><td>Problem solving across all units, discussion of past question papers, end-semester preparation</td><td>CO1 to CO7</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2>4. Learning Resources</h2>
+
+    <h3>Core textbooks</h3>
+    <ul class="plain">
+      <li>Chiang, A. C., &amp; Wainwright, K. <em>Fundamental Methods of Mathematical Economics</em> (4th ed.). McGraw-Hill.</li>
+      <li>Sydsæter, K., Hammond, P., Seierstad, A., &amp; Strøm, A. <em>Further Mathematics for Economic Analysis</em> (2nd ed.). Pearson.</li>
+    </ul>
+
+    <h3>Supplementary references</h3>
+    <ul class="plain">
+      <li>Simon, C. P., &amp; Blume, L. <em>Mathematics for Economists</em>. W. W. Norton.</li>
+      <li>Sydsæter, K., &amp; Hammond, P. <em>Essential Mathematics for Economic Analysis</em>. Pearson.</li>
+      <li>Dowling, E. T. <em>Introduction to Mathematical Economics</em> (Schaum's Outline Series). McGraw-Hill.</li>
+      <li>Hoy, M., Livernois, J., McKenna, C., Rees, R., &amp; Stengos, T. <em>Mathematics for Economics</em> (3rd ed.). MIT Press.</li>
+    </ul>
+
+    <h3>Online resources</h3>
+    <ul class="plain">
+      <li>MIT OpenCourseWare, Mathematics for Economists and Multivariable Calculus materials: <a href="https://ocw.mit.edu" target="_blank" rel="noopener">ocw.mit.edu</a></li>
+      <li>NPTEL, mathematics and economics video lectures: <a href="https://nptel.ac.in" target="_blank" rel="noopener">nptel.ac.in</a></li>
+      <li>SWAYAM, national online courses for postgraduate learners: <a href="https://swayam.gov.in" target="_blank" rel="noopener">swayam.gov.in</a></li>
+    </ul>
+
+    <h3>Practice and assessment material</h3>
+    <ul class="plain">
+      <li>Problem sets released weekly, covering each unit's worked examples and exercises.</li>
+      <li>Past question papers for revision in Week 17.</li>
+    </ul>
+  </section>
+
+  <section id="teacher">
+    <h2>5. Teacher's Information</h2>
+    <div class="contact-card">
+      <p><strong>Name:</strong> Amit K. Giri</p>
+      <p><strong>Paper:</strong> Mathematics for Economic Analysis (PG)</p>
+      <p><strong>Email:</strong> <a href="mailto:amitk03.giri@gmail.com">amitk03.giri@gmail.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Mathematics for Economic Analysis &middot; Course File &middot; January to April 2027
+</footer>
+
+</body>
+</html>
